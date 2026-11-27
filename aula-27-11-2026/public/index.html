@@ -1,11 +1,44 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Página Inicial</title>
 </head>
 <body>
-    <h1>Teste</h1>
+    <h1>Páginal Inicial</h1>
+     <h1>Cadastro de Usuários</h1>
+
+    <input type="hidden" id="usuarioId">
+
+    <label>Nome:</label>
+    <input type="text" id="nome" placeholder="Digite o nome">
+
+    <br><br>
+
+    <label>E-mail:</label>
+    <input type="email" id="email" placeholder="Digite o e-mail">
+
+    <br><br>
+
+    <button id="btnSalvar">Salvar</button>
+    <button id="btnCancelar" style="display: none;">Cancelar edição</button>
+
+    <p id="mensagem"></p>
+
+    <h2>Usuários cadastrados</h2>
+
+    <table border="1" cellpadding="8">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nome</th>
+                <th>E-mail</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody id="tabelaUsuarios"></tbody>
+    </table>
+    <script src="script.js"></script>
 </body>
 </html>
